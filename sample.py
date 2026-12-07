@@ -29,5 +29,6 @@ def calculate_tax(amount):
     return amount + tax_amount
 
 
-print(calculate_bill(2, 500))
-print(calculate_tax(900))
+if __name__ == "__main__":
+    print(calculate_bill(2, 500))
+    print(calculate_tax(900))
